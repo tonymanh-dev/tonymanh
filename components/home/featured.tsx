@@ -29,9 +29,9 @@ const phones = {
     alt: "Midori's home screen showing today's screen time and focus",
   },
   rallydate: {
-    front: "/showcase/rallydate-events.webp",
-    back: "/showcase/rallydate-event.webp",
-    alt: "rallydate's list of upcoming sports events in London",
+    front: "/showcase/rallydate-explore.webp",
+    back: "/showcase/rallydate-events.webp",
+    alt: "rallydate's Explore screen showing a runner's profile and their sports",
   },
 };
 

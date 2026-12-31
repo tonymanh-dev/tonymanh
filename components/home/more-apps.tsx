@@ -52,7 +52,7 @@ export default function MoreApps() {
               alt=""
               width={56}
               height={56}
-              className="h-14 w-14 rounded-[14px] object-cover"
+              className="h-14 w-14 rounded-[14px] object-cover ring-1 ring-white/15"
             />
             <h3 className="mt-5 text-lg font-semibold">{app.name}</h3>
             <p className="mb-5 mt-1 leading-snug text-muted-foreground">

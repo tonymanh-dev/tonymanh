@@ -1,4 +1,4 @@
-import type { Metadata } from "next";
+import type { Metadata, Viewport } from "next";
 import { Bricolage_Grotesque, Figtree } from "next/font/google";
 
 import "../styles/globals.css";
@@ -16,6 +16,8 @@ export const metadata: Metadata = {
     "Apps designed and built by Tony Manh, including Midori, rallydate and Voicera.",
 };
 
+export const viewport: Viewport = { themeColor: "#000000" };
+
 export default function RootLayout({
   children,
 }: {
@@ -24,7 +26,7 @@ export default function RootLayout({
   const locale = getLocale();
 
   return (
-    <html lang={locale}>
+    <html lang={locale} className="dark">
       <body className={`${display.variable} ${body.variable} font-sans`}>
         {children}
       </body>

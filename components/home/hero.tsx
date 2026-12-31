@@ -11,7 +11,7 @@ export default function Hero() {
       <h1 className="text-balance font-display text-5xl font-semibold leading-[1.02] tracking-tight sm:text-7xl lg:text-8xl [&:lang(ja)]:text-4xl [&:lang(ja)]:leading-tight sm:[&:lang(ja)]:text-6xl">
         {t(locale, "hero_title")}
       </h1>
-      <p className="max-w-md text-lg leading-relaxed text-muted-foreground lg:pb-2">
+      <p className="max-w-md text-lg leading-relaxed text-foreground/90 lg:pb-2">
         {t(locale, "hero_bio")}
       </p>
     </section>

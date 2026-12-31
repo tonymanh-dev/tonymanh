@@ -20,7 +20,7 @@ export default function LangSwitch() {
           lang={option.locale}
           aria-pressed={locale === option.locale}
           onClick={() => setLocale(option.locale)}
-          className="rounded-full px-3 py-1.5 text-muted-foreground transition-colors hover:text-foreground aria-pressed:bg-card aria-pressed:text-foreground"
+          className="rounded-full px-3 py-1.5 text-muted-foreground transition-colors hover:text-foreground aria-pressed:bg-primary aria-pressed:text-primary-foreground"
         >
           {option.label}
         </button>
