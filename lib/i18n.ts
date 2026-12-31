@@ -4,7 +4,7 @@ export const defaultLocale: Locale = "en";
 
 const messages = {
   en: {
-    hero_title: "Small apps for everyday life.",
+    hero_title: "Apps that make room for real life.",
     hero_bio: "I'm Tony Manh. I design and build apps that help you focus, meet people, and get things done.",
     nav_apps: "Apps",
     nav_about: "About",
@@ -18,12 +18,12 @@ const messages = {
     link_googlePlay: "Google Play",
     link_website: "Website",
     link_productHunt: "Product Hunt",
-    about_title: "Made by one person.",
-    about_body: "I'm an indie maker from Vietnam, living and working in Japan. Say hello, or follow along as I build the next one.",
+    about_title: "Come say hello.",
+    about_body: "I'm an indie maker from Vietnam, living and working in Japan. Follow along as I build the next app.",
     new_tab: "opens in a new tab",
   },
   ja: {
-    hero_title: "毎日の暮らしに、小さなアプリを。",
+    hero_title: "毎日に、ゆとりをつくるアプリ。",
     hero_bio: "Tony Manhです。集中する、人と出会う、やりたいことを進める。そんな毎日を助けるアプリをデザインし、開発しています。",
     nav_apps: "アプリ",
     nav_about: "プロフィール",
@@ -37,8 +37,8 @@ const messages = {
     link_googlePlay: "Google Play",
     link_website: "公式サイト",
     link_productHunt: "Product Hunt",
-    about_title: "ひとりでつくっています。",
-    about_body: "ベトナム出身、日本で活動する個人開発者です。お気軽に声をかけてください。次のアプリづくりの様子も発信しています。",
+    about_title: "気軽に話しかけてください。",
+    about_body: "ベトナム出身、日本で活動する個人開発者です。次のアプリづくりの様子も発信しています。",
     new_tab: "新しいタブで開きます",
   },
 } satisfies Record<Locale, Record<string, string>>;

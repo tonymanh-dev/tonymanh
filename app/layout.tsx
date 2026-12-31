@@ -11,7 +11,7 @@ const display = Bricolage_Grotesque({
 const body = Figtree({ subsets: ["latin"], variable: "--font-body" });
 
 export const metadata: Metadata = {
-  title: "Tony Manh: small apps for everyday life",
+  title: "Tony Manh: apps that make room for real life",
   description:
     "Apps designed and built by Tony Manh, including Midori, rallydate and Voicera.",
 };
