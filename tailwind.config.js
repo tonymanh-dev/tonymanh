@@ -17,6 +17,10 @@ module.exports = {
       },
     },
     extend: {
+      fontFamily: {
+        sans: ["var(--font-body)", "Hiragino Sans", "Noto Sans JP", "sans-serif"],
+        display: ["var(--font-display)", "Hiragino Sans", "Noto Sans JP", "sans-serif"],
+      },
       colors: {
         border: "hsl(var(--border))",
         input: "hsl(var(--input))",

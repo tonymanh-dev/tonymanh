@@ -3,7 +3,6 @@
 import {
   createContext,
   useContext,
-  useEffect,
   useState,
   ReactNode,
 } from "react";
@@ -30,23 +29,8 @@ export function LocaleProvider({
 
   const setLocale = (newLocale: Locale) => {
     setLocaleState(newLocale);
+    document.documentElement.lang = newLocale;
   };
-
-  useEffect(() => {
-    const handleLocaleChange = (e: CustomEvent) => {
-      setLocale(e.detail as Locale);
-    };
-
-    window.addEventListener(
-      "localeChanged",
-      handleLocaleChange as EventListener,
-    );
-    return () =>
-      window.removeEventListener(
-        "localeChanged",
-        handleLocaleChange as EventListener,
-      );
-  }, []);
 
   return (
     <LocaleContext.Provider value={{ locale, setLocale }}>

@@ -1,15 +1,19 @@
 import type { Metadata } from "next";
-import { GeistSans } from "geist/font/sans";
-import { GeistMono } from "geist/font/mono";
+import { Bricolage_Grotesque, Figtree } from "next/font/google";
 
 import "../styles/globals.css";
-import Nav from "@/components/nav";
 import { getLocale } from "@/lib/i18n-server";
 
+const display = Bricolage_Grotesque({
+  subsets: ["latin"],
+  variable: "--font-display",
+});
+const body = Figtree({ subsets: ["latin"], variable: "--font-body" });
+
 export const metadata: Metadata = {
-  title: "Tony Manh",
-  description: "",
-  icons: "👋",
+  title: "Tony Manh: small apps for everyday life",
+  description:
+    "Apps designed and built by Tony Manh, including Midori, rallydate and Voicera.",
 };
 
 export default function RootLayout({
@@ -21,8 +25,7 @@ export default function RootLayout({
 
   return (
     <html lang={locale}>
-      <body className={GeistSans.className}>
-        {/* <Nav /> */}
+      <body className={`${display.variable} ${body.variable} font-sans`}>
         {children}
       </body>
     </html>
