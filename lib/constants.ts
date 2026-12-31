@@ -17,6 +17,26 @@ export const navLinks = [
 
 const productData = [
   {
+    name: "Midori",
+    descriptions: {
+      en: "Scroll less, focus more. Block distracting apps, set a daily screen time limit, and focus without interruptions on iPhone and iPad.",
+      ja: "スクロールを減らして、もっと集中。気が散るアプリをブロックし、1日のスクリーンタイム上限を設定して、iPhoneとiPadで邪魔されずに集中。",
+    },
+    link: "https://getmidori.app/",
+    icon: "/midori.png",
+    phLink: "https://getmidori.app/",
+  },
+  {
+    name: "rallydate",
+    descriptions: {
+      en: "Join sports events and clubs near you, from social runs to padel nights, and meet people who play what you play. Also a sports-first dating app.",
+      ja: "ランニングからパデルまで、近くのスポーツイベントやクラブに参加して、同じスポーツを楽しむ仲間と出会える。スポーツから始まるデーティングアプリとしても。",
+    },
+    link: "https://rallydate.app/",
+    icon: "/rallydate.png",
+    phLink: "https://rallydate.app/",
+  },
+  {
     name: "Voicera",
     descriptions: {
       en: "Talk. It's written. Dictate, edit, and ask questions by voice on your Mac, turning speech into polished text without leaving your current app.",
